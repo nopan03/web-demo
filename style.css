@@ -1,0 +1,57 @@
+/* Reset sederhana */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f8f9fa;
+  color: #333;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  background: #0077b6;
+  color: white;
+  padding: 20px 10px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+.hero {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.hero img {
+  width: 60%;        
+  max-width: 500px;   
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.content {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.content h2 {
+  margin-bottom: 10px;
+  color: #0077b6;
+}
+
+footer {
+  background: #023e8a;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
